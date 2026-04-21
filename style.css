@@ -1,0 +1,31 @@
+@charset "UTF-8";
+
+/* リセットCSS（sanitize.css） */
+@import "node_modules/sanitize.css/sanitize.css";
+
+html{
+  font-size: 62.5%;
+}
+
+body {
+  background-color: #f5f4f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: 1.6rem;
+}
+
+main{
+  max-width: 480px;
+  background-color: #ffffff;
+  border: solid 1px #d3d1c7;
+  border-radius: 8px;
+  padding: 40px 24px;
+}
+
+.title{
+  font-size: 2.4rem;
+  margin: 0;
+  color: #2c2c2a;
+}
