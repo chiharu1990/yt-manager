@@ -1,10 +1,7 @@
 @charset "UTF-8";
 
-/* リセットCSS（sanitize.css） */
-@import "node_modules/sanitize.css/sanitize.css";
-
 html{
-  font-size: 62.5%;
+  font-size: 10px;
 }
 
 body {
@@ -12,12 +9,14 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100vh;
+  min-height: 100vh;
   font-size: 1.6rem;
+  line-height: 1.8;
 }
 
 main{
   max-width: 480px;
+  width: 100%;
   background-color: #ffffff;
   border: solid 1px #d3d1c7;
   border-radius: 8px;
@@ -28,4 +27,105 @@ main{
   font-size: 2.4rem;
   margin: 0;
   color: #2c2c2a;
+  text-align: center;
+}
+
+.read-txt{
+  color: #888780;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.upload-area {
+  border: 2px dashed #d3d1c7;
+  border-radius:  8px;
+  padding: 24px;
+  text-align: center;
+  margin-top: 32px;
+  transition: opacity 0.3s;
+  cursor: pointer;
+}
+
+.upload-area:hover {
+  opacity: 0.7;
+}
+
+.upload-area__icon {
+  border: solid 1px #d3d1c7;
+  width: fit-content;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  margin: 0 auto;
+}
+
+.upload-area__txt {
+  font-size: 1.6rem;
+  color: #444441;
+}
+
+.upload-area__subTxt {
+  font-size: 1.4rem;
+  color: #888780;
+  margin: 0;
+}
+
+.separator {
+  position: relative;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.separator::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: #d3d1c7;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  translate: 0 -50%;
+  z-index: 0;
+}
+
+.separator span{
+  color: #b4b2a9;
+  background: #ffffff;
+  font-size: 1.4rem;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  padding: 0 8px;
+}
+
+.sampleData{
+  text-align: center;
+}
+
+.sampleData__txt{
+  font-size: 1.4rem;
+  color: #888780;
+  margin: 0;
+}
+
+.sampleData__btnWrapper {
+  margin: 16px 0 0;
+}
+
+.sampleData__btn {
+  border: solid 1px #b4b2a9;
+  background: #ffffff;
+  width: 100%;
+  border-radius: 4px;
+  padding: 12px 10px;
+  color: #444441;
+  font-size: 1.4rem;
+  transition: opacity 0.3s;
+  cursor: pointer;
+}
+
+.sampleData__btn:hover {
+  opacity: 0.7;
 }
